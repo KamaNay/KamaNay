@@ -3,6 +3,8 @@
 Cursando Ciência da Computação na UTFPR (formatura em dez/2026) e trabalhando como **Engenheiro de Software** (backend e integrações de dados) na Animo Creative.
 Estou buscando minha **primeira posição em Ciência de Dados**. Gosto de levar o modelo até o fim: dado → modelo validado → API ou dashboard que alguém usa.
 
+Data science portfolio: forecasting, classification and A/B testing, taken all the way to APIs and dashboards. Projects documented in Portuguese.
+
 - 📫 [andrenoronha34@gmail.com](mailto:andrenoronha34@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/andre-nsmm)
 
 ## Projetos
@@ -10,7 +12,7 @@ Estou buscando minha **primeira posição em Ciência de Dados**. Gosto de levar
 | Projeto | O que faz | Resultado | Stack |
 |---|---|---|---|
 | [**API de Previsão de Demanda**](https://github.com/KamaNay/API-de-Previsao-de-Demanda-de-Estoque) | Modelo de demanda diária servido por API serverless, com previsões geradas todo dia por automação agendada e monitoradas em dashboard | MAE 5,95 contra 9,08 do baseline (−34,5%) | XGBoost, FastAPI, AWS Lambda, Supabase, Power BI |
-| [**Torre de Controle Logístico**](https://github.com/KamaNay/Previsao-de-Demanda-e-Logistica) | Prevê atrasos de entrega no Olist antes do despacho e entrega um dashboard executivo | ROC-AUC 0,74 e PR-AUC 0,19 (2,8x o acaso), com probabilidades calibradas | Python, scikit-learn, Power BI |
+| [**Torre de Controle Logístico**](https://github.com/KamaNay/Torre-de-Controle-Logistico) | Prevê atrasos de entrega no Olist antes do despacho e entrega um dashboard executivo | ROC-AUC 0,74 e PR-AUC 0,19 (2,8x o acaso), com probabilidades calibradas | Python, scikit-learn, Power BI |
 | [**E-commerce Data Pipeline**](https://github.com/KamaNay/E-commerce_Data_Pipeline) | Modelagem relacional, geração de dados sintéticos e análise de vendas | Pipeline completo, do ORM à análise | SQLAlchemy 2.0, MySQL, Pandas |
 | [**Teste A/B de Checkout**](https://github.com/KamaNay/Teste_AB_Conversao) | Teste de hipótese para decidir se um botão de compra em 1 clique vale o investimento | p = 0,052, então a recomendação é não lançar ainda | statsmodels, Pandas |
 | [**ETL com PySpark (NYC Taxi)**](https://github.com/KamaNay/BigDataAnalytics_AND_ETL-Mobilidade_Urbana-NYC_Taxi) | ETL em camadas raw → processed (Parquet) e análise com Spark SQL | 7,1 milhões de corridas processadas | PySpark, Parquet |
