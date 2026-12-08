@@ -1,7 +1,7 @@
 ## Olá! Eu sou o André Noronha👋
 
 Cursando Ciência da Computação na UTFPR (formatura em dez/2026) e trabalhando como **Engenheiro de Software** (backend e integrações de dados) na Animo Creative.
-Estou buscando minha **primeira posição em Ciência de Dados**. Gosto de levar o modelo até o fim: dado → modelo validado → API ou dashboard que alguém usa.
+Estou buscando trabalhar com Ciência de Dados. Gosto de levar o modelo até o fim: dado → modelo validado → API ou dashboard que alguém usa.
 
 Data science portfolio: forecasting, classification and A/B testing, taken all the way to APIs and dashboards. Projects documented in Portuguese.
 
